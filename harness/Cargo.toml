@@ -90,7 +90,7 @@ solana-svm-log-collector = { workspace = true, features = ["agave-unstable-api"]
 solana-svm-timings = { workspace = true, features = ["agave-unstable-api"] }
 solana-syscalls = { workspace = true, features = ["agave-unstable-api"] }
 solana-system-program = { workspace = true, features = ["agave-unstable-api"] }
-solana-sysvar = { workspace = true, features = ["wincode"] }
+solana-sysvar = { workspace = true, features = ["serde", "wincode"] }
 solana-sysvar-id = { workspace = true }
 solana-transaction-context = { workspace = true, features = ["agave-unstable-api", "dev-context-only-utils"] }
 solana-transaction-error = { workspace = true }
